@@ -1,0 +1,8 @@
+.idea/
+*.iml
+target/
+node_modules/
+**/Database/Data/
+*.mv.db
+*.trace.db
+.DS_Store
